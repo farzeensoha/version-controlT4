@@ -1,0 +1,16 @@
+# .gitignore
+# Dependency directories
+node_modules/
+vendor/
+
+# Build/Artifact directories
+dist/
+build/
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
